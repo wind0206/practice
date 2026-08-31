@@ -1,7 +1,199 @@
-电子科技大学坐落于四川成都，是教育部直属全国重点大学，位列国家首批“211工程”“985工程”及“双一流”A类建设高校。它被誉为“中国民族电子工业摇篮”和“中国电子类院校排头兵”。
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>电子科技大学</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        background: linear-gradient(135deg, #0a1f44 0%, #123a6b 50%, #0f2f5c 100%);
+        color: #eef3fa;
+        line-height: 1.9;
+    }
+    .container {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 0 20px 60px;
+    }
+    header {
+        text-align: center;
+        padding: 60px 20px 30px;
+        position: relative;
+    }
+    header .badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(120,180,255,0.4);
+        color: #7fd4ff;
+        font-size: 0.85em;
+        padding: 5px 16px;
+        border-radius: 20px;
+        margin-bottom: 18px;
+        letter-spacing: 2px;
+    }
+    header h1 {
+        font-size: 2.6em;
+        margin: 0;
+        background: linear-gradient(90deg, #7fd4ff, #b39dff, #7fd4ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 900;
+        letter-spacing: 4px;
+    }
+    header p.subtitle {
+        color: #9fb3d4;
+        margin-top: 14px;
+        font-size: 1.05em;
+        letter-spacing: 1px;
+    }
+    .divider {
+        text-align: center;
+        margin: 30px 0;
+        color: #4a6fa5;
+        letter-spacing: 10px;
+        font-size: 1.2em;
+    }
+    .card {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(127,212,255,0.15);
+        border-radius: 18px;
+        padding: 26px 30px;
+        margin-bottom: 24px;
+        backdrop-filter: blur(6px);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+        transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(127,212,255,0.5);
+    }
+    .card-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.25em;
+        font-weight: bold;
+        margin-bottom: 14px;
+        color: #7fd4ff;
+    }
+    .card-title .icon {
+        font-size: 1.3em;
+    }
+    .card p {
+        margin: 0;
+        text-indent: 2em;
+        font-size: 1.02em;
+        color: #dbe6f5;
+    }
 
-学校前身是1956年在周恩来总理亲自部署下，由交通大学、南京工学院、华南工学院的电讯工程专业合并创建的成都电讯工程学院，是新中国第一所无线电大学。1988年更名后，现已发展为以电子信息科技为核心，工、理、管、文、医协调发展的多科性研究型大学。
+    /* 数据统计栏 */
+    .stats {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+    }
+    .stat-item {
+        flex: 1;
+        min-width: 130px;
+        text-align: center;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(127,212,255,0.2);
+        border-radius: 14px;
+        padding: 16px 10px;
+    }
+    .stat-item .num {
+        font-size: 1.5em;
+        font-weight: 900;
+        color: #7fd4ff;
+    }
+    .stat-item .label {
+        font-size: 0.85em;
+        color: #9fb3d4;
+        margin-top: 4px;
+    }
 
-学科实力上，电子科学与技术和信息与通信工程两大核心学科均为A+。在国际ESI排名中，计算机科学进入全球前万分之一（位列全球第4或第5），工程学、材料科学、化学进入全球前1‰，另有16个学科进入全球前1%。
+    /* 标签 */
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+    }
+    .tag {
+        background: rgba(127,212,255,0.12);
+        border: 1px solid rgba(127,212,255,0.3);
+        color: #a9e2ff;
+        font-size: 0.85em;
+        padding: 5px 14px;
+        border-radius: 16px;
+    }
 
-学校秉持“求实求真，大气大为”的校训，实施以“唤起好奇、激发潜能”为核心的“新工科”教育改革。现有清水河、沙河、九里堤三个校区，环境优美，享有“最美银杏大学”美誉。学校创新人才辈出，本科深造率超70%，学生竞赛成绩位列全国前三。
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #6f89b3;
+        font-size: 0.95em;
+        letter-spacing: 1px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="badge">211 · 985 · 双一流 A类</div>
+        <h1>电子科技大学</h1>
+        <p class="subtitle">中国民族电子工业的摇篮 · 电子类院校排头兵</p>
+    </header>
+
+    <div class="stats">
+        <div class="stat-item">
+            <div class="num">1956</div>
+            <div class="label">建校年份</div>
+        </div>
+        <div class="stat-item">
+            <div class="num">A+ × 2</div>
+            <div class="label">顶尖学科</div>
+        </div>
+        <div class="stat-item">
+            <div class="num">Top 1‰</div>
+            <div class="label">ESI三学科</div>
+        </div>
+        <div class="stat-item">
+            <div class="num">70%+</div>
+            <div class="label">本科深造率</div>
+        </div>
+    </div>
+
+    <div class="divider">◆ ◆ ◆</div>
+
+    <div class="card">
+        <div class="card-title"><span class="icon">🏛️</span>历史沿革</div>
+        <p>学校前身是1956年在周恩来总理亲自部署下，由交通大学、南京工学院、华南工学院的电讯工程专业合并创建的成都电讯工程学院，是新中国第一所无线电大学。1988年更名后，现已发展为以电子信息科技为核心，工、理、管、文、医协调发展的多科性研究型大学。</p>
+    </div>
+
+    <div class="card">
+        <div class="card-title"><span class="icon">📊</span>学科实力</div>
+        <p>学科实力上，电子科学与技术和信息与通信工程两大核心学科均为A+。在国际ESI排名中，计算机科学进入全球前万分之一（位列全球第4或第5），工程学、材料科学、化学进入全球前1‰，另有16个学科进入全球前1%。</p>
+        <div class="tags">
+            <span class="tag">电子科学与技术 A+</span>
+            <span class="tag">信息与通信工程 A+</span>
+            <span class="tag">计算机科学 全球前万分之一</span>
+            <span class="tag">16个学科 全球前1%</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-title"><span class="icon">🏫</span>校园与文化</div>
+        <p>学校秉持“求实求真，大气大为”的校训，实施以“唤起好奇、激发潜能”为核心的“新工科”教育改革。现有清水河、沙河、九里堤三个校区，环境优美，享有“最美银杏大学”美誉。学校创新人才辈出，本科深造率超70%，学生竞赛成绩位列全国前三。</p>
+    </div>
+
+    <footer>清水河 · 沙河 · 九里堤 —— 三校区育英才</footer>
+</div>
+</body>
+</html>
+ 
