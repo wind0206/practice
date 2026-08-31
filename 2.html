@@ -1,7 +1,120 @@
-说到可爱动物，脑海里最先蹦出来的，大概就是大熊猫了。圆滚滚的身材像糯米团子，顶着天生的“墨镜”，内八字的步伐像在走模特步。最治愈的是它抱着竹子啃的憨态——明明是个纯粹的食肉动物，却偏偏爱上了吃素，咀嚼时还会发出“嘎嘣”脆响，一脸满足。
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>可爱动物物语</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        background: linear-gradient(135deg, #ffe9f0 0%, #fff4e6 50%, #e8f7f0 100%);
+        color: #4a3f35;
+        line-height: 1.9;
+    }
+    .container {
+        max-width: 760px;
+        margin: 40px auto;
+        padding: 0 20px 60px;
+    }
+    header {
+        text-align: center;
+        padding: 50px 20px 30px;
+    }
+    header h1 {
+        font-size: 2.4em;
+        margin: 0;
+        background: linear-gradient(90deg, #ff8fa3, #ffb347, #6fcf97);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 900;
+    }
+    header p {
+        color: #a08d7d;
+        margin-top: 10px;
+        font-size: 1.05em;
+    }
+    .card {
+        background: #ffffffcc;
+        border-radius: 20px;
+        padding: 28px 32px;
+        margin-bottom: 26px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+        backdrop-filter: blur(4px);
+        border-left: 6px solid transparent;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 30px rgba(0,0,0,0.1);
+    }
+    .card.panda { border-left-color: #6b6b6b; }
+    .card.pet { border-left-color: #ff8fa3; }
+    .card.contrast { border-left-color: #ffb347; }
+    .card.pure { border-left-color: #6fcf97; }
 
-再来看看毛茸茸的猫狗幼崽。小猫那粉嫩的小肉垫、蓝膜未褪时好奇的眼神，还有追着激光点疯跑的傻气，每一帧都能融化人心。小狗则用湿漉漉的鼻尖和疯狂摇摆的“螺旋桨”尾巴表达欢喜，哪怕只是刚从外面回来，它也会像迎接英雄般扑进你怀里。
+    .card-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.3em;
+        font-weight: bold;
+        margin-bottom: 12px;
+        color: #6b4f3f;
+    }
+    .card-title .emoji {
+        font-size: 1.4em;
+    }
+    .card p {
+        margin: 0;
+        text-indent: 2em;
+        font-size: 1.02em;
+    }
+    footer {
+        text-align: center;
+        margin-top: 40px;
+        color: #b09a86;
+        font-size: 1.1em;
+    }
+    .paw {
+        text-align: center;
+        font-size: 1.6em;
+        margin: 20px 0;
+        letter-spacing: 12px;
+        opacity: 0.6;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>🐼 可爱动物物语 🐾</h1>
+        <p>那些藏在毛茸茸背后的治愈瞬间</p>
+    </header>
 
-其实动物的可爱，也藏在一些“反差萌”里。比如水豚，永远顶着一张“佛系”方脸，对周遭一切看淡，任由小鸟小猴在它背上歇脚，堪称动物界的“交际花”；而藏狐则凭借一张“国字大方脸”和自带“厌世”表情的小眼睛，凭实力演绎了“丑萌”也是顶级可爱。
+    <div class="paw">🐾 🐾 🐾</div>
 
-除了颜值，动物的天真行为更是治愈源泉：小羊羔高兴时会“蹦迪”式跳高，柴犬会把脸挤进沙发缝只为叼出玩具。它们从不刻意讨好，却用最真实的生命状态告诉我们——纯粹，就是最高级的可爱。你更喜欢哪一种呢？🐾
+    <div class="card panda">
+        <div class="card-title"><span class="emoji">🐼</span>国宝级治愈——大熊猫</div>
+        <p>说到可爱动物，脑海里最先蹦出来的，大概就是大熊猫了。圆滚滚的身材像糯米团子，顶着天生的“墨镜”，内八字的步伐像在走模特步。最治愈的是它抱着竹子啃的憨态——明明是个纯粹的食肉动物，却偏偏爱上了吃素，咀嚼时还会发出“嘎嘣”脆响，一脸满足。</p>
+    </div>
+
+    <div class="card pet">
+        <div class="card-title"><span class="emoji">🐱🐶</span>毛茸茸的猫狗幼崽</div>
+        <p>再来看看毛茸茸的猫狗幼崽。小猫那粉嫩的小肉垫、蓝膜未褪时好奇的眼神，还有追着激光点疯跑的傻气，每一帧都能融化人心。小狗则用湿漉漉的鼻尖和疯狂摇摆的“螺旋桨”尾巴表达欢喜，哪怕只是刚从外面回来，它也会像迎接英雄般扑进你怀里。</p>
+    </div>
+
+    <div class="card contrast">
+        <div class="card-title"><span class="emoji">🦫🦊</span>反差萌担当</div>
+        <p>其实动物的可爱，也藏在一些“反差萌”里。比如水豚，永远顶着一张“佛系”方脸，对周遭一切看淡，任由小鸟小猴在它背上歇脚，堪称动物界的“交际花”；而藏狐则凭借一张“国字大方脸”和自带“厌世”表情的小眼睛，凭实力演绎了“丑萌”也是顶级可爱。</p>
+    </div>
+
+    <div class="card pure">
+        <div class="card-title"><span class="emoji">🐑🐕</span>最纯粹的可爱</div>
+        <p>除了颜值，动物的天真行为更是治愈源泉：小羊羔高兴时会“蹦迪”式跳高，柴犬会把脸挤进沙发缝只为叼出玩具。它们从不刻意讨好，却用最真实的生命状态告诉我们——纯粹，就是最高级的可爱。</p>
+    </div>
+
+    <footer>你更喜欢哪一种呢？🐾</footer>
+</div>
+</body>
+</html>
