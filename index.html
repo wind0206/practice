@@ -2,6 +2,36 @@
 <!-- saved from url=(0032)https://hello.teacherfan.cn/zoo/ -->
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <title>My Zoo Portal</title>
+    <style>
+        .zoo-photo {
+            width: 300px;
+            height: 200px;
+            cursor: zoom-in;
+        }
+
+        #photo-viewer {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 10;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: rgba(0, 0, 0, 0.8);
+            cursor: zoom-out;
+        }
+
+        #photo-viewer.open {
+            display: flex;
+        }
+
+        #photo-viewer img {
+            max-width: 90vw;
+            max-height: 90vh;
+            width: auto;
+            height: auto;
+        }
+    </style>
 </head>
 <body>
 
@@ -14,39 +44,21 @@
     <h2>Our Animals</h2>
 
     <h3>Giraffe</h3>
-    <img src="./My Zoo Portal_files/heping.jpg" alt="Placeholder picture of Animal 1">
-    <style> 
-        img {
-            width: 300px;
-            height: 200px;
-        }
-    </style>
+    <img class="zoo-photo" src="./My Zoo Portal_files/heping.jpg" alt="Placeholder picture of Animal 1">
     <p>This is a short description of Animal 1. We will replace this text later.</p>
     <a href="1.html">Learn more about Animal 1</a>
 
     <hr>
 
     <h3>Snake</h3>
-    <img src="./My Zoo Portal_files/renzhiyao.jpg" alt="Placeholder picture of Animal 2">
-    <style> 
-        img {
-            width: 300px;
-            height: 200px;
-        }
-    </style>
+    <img class="zoo-photo" src="./My Zoo Portal_files/renzhiyao.jpg" alt="Placeholder picture of Animal 2">
     <p>This is a short description of Animal 2. We will replace this text later.</p>
     <a href="2.html">Learn more about Animal 2</a>
 
     <hr>
 
     <h3>Bear</h3>
-    <img src="./My Zoo Portal_files/shuiping.jpg" alt="Placeholder picture of Animal 3">
-    <style> 
-        img {
-            width: 300px;
-            height: 200px;
-        }
-    </style>
+    <img class="zoo-photo" src="./My Zoo Portal_files/shuiping.jpg" alt="Placeholder picture of Animal 3">
     <p>This is a short description of Animal 3. We will replace this text later.</p>
     <a href="3.html">Learn more about Animal 3</a>
 
@@ -54,6 +66,27 @@
 
     <p>More animals coming soon!</p>
 
+    <div id="photo-viewer" aria-hidden="true">
+        <img src="" alt="">
+    </div>
 
+    <script>
+        const photoViewer = document.querySelector('#photo-viewer');
+        const viewerImage = photoViewer.querySelector('img');
+
+        document.querySelectorAll('.zoo-photo').forEach((photo) => {
+            photo.addEventListener('click', () => {
+                viewerImage.src = photo.src;
+                viewerImage.alt = photo.alt;
+                photoViewer.classList.add('open');
+                photoViewer.setAttribute('aria-hidden', 'false');
+            });
+        });
+
+        photoViewer.addEventListener('click', () => {
+            photoViewer.classList.remove('open');
+            photoViewer.setAttribute('aria-hidden', 'true');
+        });
+    </script>
 
 </body></html>
